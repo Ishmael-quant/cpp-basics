@@ -1,7 +1,7 @@
 # C++ Basics
 
 This repository contains C++ practice file/projects aimed at developing my skills
-The best way to learn is by doing, so that's why I test myself by building apps in C++. On the way, I might get stuck, but there is always help. Most of the help comes from YouTube videos, GitHub Copilot or C+++ websites
+The best way to learn is by doing, so that's why I test myself by building apps in C++. On the way, I might get stuck, but there is always help. Most of the help comes from YouTube videos, GitHub Copilot or C++ websites
 
 ## How I learn
 -I focus on understanding logic before syntax.
@@ -10,5 +10,5 @@ The best way to learn is by doing, so that's why I test myself by building apps 
 -Learn from my mistakes, challenges, logic and misplanning. 
 
 ## Status
-Completed a course on Introduction to C++ on Sololearn, but I'll have to retake it because I have forgotten some of the material.
+Completed a course on Introduction to C++ on Sololearn and watched a one-hour video on YouTube from Programming with Mosh.
 Before that, I started a course in Intermediate C++, but still pending due to the retake of Introduction to C++.
